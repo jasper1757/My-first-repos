@@ -1,1 +1,41 @@
 
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Joel's First Website</title>
+    <style>
+        body {
+            background-color: lightblue;
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        p {
+            font-size: 20px;
+        }
+
+        button {
+            background-color: green;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Welcome to My Website!</h1>
+
+    <p>My name is Joel and this is my first GitHub webpage.</p>
+
+    <button onclick="alert('Welcome to my website!')">
+        Click Me
+    </button>
+
+</body>
+</html>
